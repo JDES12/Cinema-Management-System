@@ -11,10 +11,11 @@ customers, bookings, seat reservations, payments and reports.
 
 ## Team 8
 
-- Flor Liliana Perez Serrano
-- Alejandro Garcia Rascon
-- Danilo Escalante Salazar
-- Ximena Duarte Aguilera
+- Flor Liliana Perez Serrano - 300438192
+- Alejandro Garcia Rascon - 300386160
+- Danilo Escalante Salazar - 300433273
+- Ximena Duarte Aguilera - 300408524
+
 
 ## Features
 
